@@ -1,0 +1,24 @@
+# Raw and converted data are not versioned; scripts/01_download_data.py fetches them.
+data/
+
+# Local working notes (planning, status, Turkish report) stay outside the repository.
+_local/
+
+# Project virtual environment
+.venv/
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Editor folders
+.vscode/
+
+# OS
+Thumbs.db
+desktop.ini
