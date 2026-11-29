@@ -22,3 +22,6 @@ __pycache__/
 # OS
 Thumbs.db
 desktop.ini
+
+# Fitted models are rebuilt by the scripts; only their predictions and metrics are versioned.
+results/models/
