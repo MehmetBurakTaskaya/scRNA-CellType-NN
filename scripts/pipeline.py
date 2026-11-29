@@ -130,6 +130,14 @@ class Preprocessor:
     def state(self):
         return {"genes": self.genes, "mean": self.mean.tolist(), "std": self.std.tolist()}
 
+    @classmethod
+    def load(cls, path):
+        z = np.load(path, allow_pickle=True)
+        pre = cls()
+        pre.gene_index, pre.mean, pre.std = z["gene_index"], z["mean"], z["std"]
+        pre.genes, pre.genes_all = list(z["genes"]), list(z["genes_all"])
+        return pre
+
 
 def benchmark_input(adata):
     """The benchmark's own input for its general-purpose classifiers: log1p of raw counts, all genes."""
@@ -143,10 +151,13 @@ def benchmark_input(adata):
 def make_baseline(name, param=None):
     if name == "logreg":
         return LogisticRegression(C=param, max_iter=2000)
+    # dual=True: the coordinate-descent solver, as in the benchmark's scikit-learn 0.19. With "auto",
+    # scikit-learn 1.5 picks the primal solver when cells outnumber genes, and on this dense, scaled
+    # input that took minutes per fit for the same objective (D8).
     if name in ("svm", "svm_benchmark_input"):
-        return LinearSVC(C=param, max_iter=10000, random_state=0)
+        return LinearSVC(C=param, dual=True, max_iter=10000, random_state=0)
     if name == "svm_rejection":
-        return CalibratedClassifierCV(LinearSVC(C=param, max_iter=10000, random_state=0),
+        return CalibratedClassifierCV(LinearSVC(C=param, dual=True, max_iter=10000, random_state=0),
                                       method="sigmoid", cv=3)
     if name == "nearest_centroid":
         return NearestCentroid()
@@ -261,6 +272,33 @@ def evaluate(y_true, y_pred, train_classes, classes=None):
         "n_removed_untrained_class": int((~trained).sum()),
         "classes": list(classes),
     }
+
+
+# ------------------------------------------------------------------------------------- freezing
+
+# The code that turns the frozen settings into test numbers. Its hashes are written into
+# results/frozen_config.json before any test cell is predicted, and checked again when it runs.
+FROZEN_CODE = ["scripts/pipeline.py", "scripts/06_train_final.py", "scripts/07_evaluate.py"]
+
+
+def sha256_file(path):
+    import hashlib
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def code_hashes():
+    return {p: sha256_file(os.path.join(ROOT, p)) for p in FROZEN_CODE}
+
+
+def check_code_hashes(cfg):
+    now = code_hashes()
+    changed = [p for p, h in cfg["code_sha256"].items() if now.get(p) != h]
+    if changed:
+        raise SystemExit("code changed since the configuration was frozen: %s" % ", ".join(changed))
 
 
 class Timer:
