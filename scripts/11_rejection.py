@@ -1,6 +1,6 @@
 """Unseen cell populations (K13, D10), on the benchmark's own rejection subset of Zheng 68K.
 
-    python scripts/11_rejection.py    -> results/rejection.json
+    python scripts/11_rejection.py    -> results/rejection.json, results/predictions/rejection_*.csv
 
 Three tasks as in Abdelaal et al.: all T cells, the CD4+ T cells, or only the CD4+/CD45RO+ memory T cells
 are left out of training and shown at test. The known classes are split 80 / 20 (stratified, seed 0);
@@ -64,12 +64,17 @@ def main():
         X, Xk, Xu = pre.transform(tr), pre.transform(kt), pre.transform(un)
         res = {"n_train": int(tr.n_obs), "n_known_test": int(kt.n_obs), "n_unseen": int(un.n_obs),
                "trained_classes": classes, "unseen_classes": unseen, "models": {}}
+        preds = pd.DataFrame({"cell": list(un.obs_names) + list(kt.obs_names),
+                              "true": list(un.obs["label"].astype(str)) + list(yk),
+                              "set": ["unseen"] * un.n_obs + ["known"] * kt.n_obs})
         for name, key, param in (("svm_rejection", "svm_rejection", hp["svm_rejection"]["param"]),
                                  ("logreg", "logreg", hp["logreg"]["param"])):
             model = P.make_baseline(key, param).fit(X, y)
             pu, tu = P.predict_with_rejection(model, Xu)
             pk, tk = P.predict_with_rejection(model, Xk)
             res["models"][name] = {"unseen": summarise(pu, tu), "known": summarise(pk, tk, yk, classes)}
+            preds[name] = list(pu) + list(pk)
+            preds[name + "_maxprob"] = list(tu) + list(tk)
         m = hp["mlp"]
         seeds = []
         for s in m["seeds"]:
@@ -81,10 +86,16 @@ def main():
             pu[tu < P.REJECT_THRESHOLD] = P.UNKNOWN
             pk[tk < P.REJECT_THRESHOLD] = P.UNKNOWN
             seeds.append({"unseen": summarise(pu, tu), "known": summarise(pk, tk, yk, classes)})
+            preds["mlp_seed%d" % s] = list(pu) + list(pk)
+            preds["mlp_seed%d_maxprob" % s] = list(tu) + list(tk)
         res["models"]["mlp"] = {"seeds": seeds, "epochs": mlp_epochs(tr.n_obs),
                                 "unseen_pct_rejected_mean": float(np.mean([x["unseen"]["pct_rejected"] for x in seeds])),
                                 "known_pct_rejected_mean": float(np.mean([x["known"]["pct_rejected"] for x in seeds]))}
         report[task] = res
+        os.makedirs(os.path.join(P.RESULTS, "predictions"), exist_ok=True)
+        slug = task.replace("+", "").replace("/", "_").replace(" ", "_").lower()
+        preds.to_csv(os.path.join(P.RESULTS, "predictions", "rejection_%s.csv" % slug), index=False,
+                     lineterminator="\n")
         print("%-22s unseen rejected: SVM_rej %.1f%%  LR %.1f%%  MLP %.1f%% | known wrongly rejected: %.1f%% %.1f%% %.1f%%" % (
             task, res["models"]["svm_rejection"]["unseen"]["pct_rejected"], res["models"]["logreg"]["unseen"]["pct_rejected"],
             res["models"]["mlp"]["unseen_pct_rejected_mean"], res["models"]["svm_rejection"]["known"]["pct_rejected"],
