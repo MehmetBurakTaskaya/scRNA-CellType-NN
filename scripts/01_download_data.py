@@ -107,7 +107,7 @@ def list_members(zf):
     rows = [{"name": i.filename, "compressed": i.compress_size, "size": i.file_size}
             for i in zf.infolist() if not i.is_dir()]
     os.makedirs(RESULTS, exist_ok=True)
-    with open(os.path.join(RESULTS, "zenodo_members.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(RESULTS, "zenodo_members.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump({"url": URL, "zip_size": ZIP_SIZE, "zip_md5": ZIP_MD5, "members": rows}, f, indent=1)
     return rows
 
@@ -153,7 +153,7 @@ def fetch(zf, rf, patterns):
         }
         print("  %-70s %8.1f MB  %5.0f s" % (info.filename, info.file_size / 1e6, time.time() - t0),
               flush=True)
-        with open(manifest_path, "w", encoding="utf-8") as f:
+        with open(manifest_path, "w", encoding="utf-8", newline="\n") as f:
             json.dump(manifest, f, indent=1)
     print("transferred %.1f MB in total" % (rf.bytes_fetched / 1e6), flush=True)
 

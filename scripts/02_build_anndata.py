@@ -175,7 +175,7 @@ def main():
         summary[name] = s
         print("  wrote %s (%.0f MB), %d x %d, nnz %.1f%%" % (os.path.relpath(path, ROOT), s["h5ad_bytes"] / 1e6,
               adata.n_obs, adata.n_vars, 100 * s["nonzero_fraction"]), flush=True)
-    with open(os.path.join(RESULTS, "data_summary.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(RESULTS, "data_summary.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(summary, f, indent=1)
     return 0
 
