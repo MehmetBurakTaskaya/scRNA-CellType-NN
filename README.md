@@ -2,6 +2,16 @@
 
 ![Summary: within one protocol the three models tie; across protocols the protocol costs more than the model, weakly; T cells left out of training are mostly called B cells](figures/fig0_summary.png)
 
+> **Second version:** [scRNA-CellType-NN-v2](https://github.com/MehmetBurakTaskaya/scRNA-CellType-NN-v2)
+> removes this study's main limits:
+> - eight donors of a CITE-seq atlas, each held out in turn;
+> - batch correction on this repository's protocol grid;
+> - a novelty detector;
+> - four pancreas studies.
+>
+> The tie with logistic regression holds there too, and batch correction removes most of the drop when the
+> protocol changes.
+
 ## What this repository shows
 
 - **The source's main finding holds under a stricter test.** Abdelaal et al. (2019) found that simple
