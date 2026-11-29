@@ -67,6 +67,7 @@ def within_table():
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")   # the Windows console code page cannot print "−" or "±"
     out = within_table()
     if out:
         with open(os.path.join(RES, "table_within.md"), "w", encoding="utf-8", newline="\n") as f:
