@@ -66,13 +66,95 @@ def within_table():
     return "\n".join(lines) + "\n"
 
 
+def grid_table():
+    g = load("test_metrics_grid.json")
+    if g is None:
+        return None
+    g = g["pairs"]
+    trains = ["10Xv2", "Drop-seq", "inDrop", "Seq-Well"]
+    tests = trains + ["Smart-Seq2", "CEL-Seq2"]
+    lines = ["## Cross-protocol grid: median F1 (train on donor 1, test on donor 2)\n",
+             "Diagonal (same protocol, other donor) in bold. Each cell uses its own evaluation classes.\n"]
+    for key, label in (("logreg", "Logistic regression"), ("svm", "Linear SVM"), ("mlp", "MLP (mean of 3 seeds)"),
+                       ("svm_rejection", "Linear SVM with rejection (% unlabeled in brackets)")):
+        lines += ["### %s\n" % label, "| Train \\ test | " + " | ".join(tests) + " |", "|---|" + "---|" * len(tests)]
+        for r in trains:
+            cells = []
+            for c in tests:
+                x = g["%s->%s" % (r, c)]["metrics"][key]
+                s = "%.3f" % x["median_f1"]
+                if key == "svm_rejection":
+                    s += " (%.0f)" % x["pct_unlabeled"]
+                cells.append("**%s**" % s if r == c else s)
+            lines.append("| %s | %s |" % (r, " | ".join(cells)))
+        lines.append("")
+    a = load("transfer_analysis.json")
+    if a:
+        k = a["k10"]
+        lines += ["## Drop against model gap (K10)\n",
+                  "| Train → test | Shared classes | Drop LR | Drop SVM | Drop MLP | Mean drop | Model gap |",
+                  "|---|---|---|---|---|---|---|"]
+        for p in sorted(k["pairs"], key=lambda p: -p["mean_drop"]):
+            lines.append("| %s → %s | %d | %+.3f | %+.3f | %+.3f | %+.3f | %.3f |" % (
+                p["train"], p["test"], len(p["common_classes"]), p["drop"]["logreg"], p["drop"]["svm"],
+                p["drop"]["mlp"], p["mean_drop"], p["model_gap"]))
+        lines += ["", "Median drop %.3f, median model gap %.3f; the drop exceeds the gap in %d of %d pairs." % (
+            k["median_drop"], k["median_model_gap"], k["pairs_drop_exceeds_gap"], k["n_pairs"])]
+    return "\n".join(lines) + "\n"
+
+
+def curve_table():
+    lc = load("learning_curve.json")
+    if lc is None:
+        return None
+    lines = ["## Learning curve (validation: train on run A subsamples, evaluate on run B)\n",
+             "| Training cells | Classes | Logistic regression | Linear SVM | MLP | MLP epochs | MLP − best linear (per repeat) |",
+             "|---|---|---|---|---|---|---|"]
+    for n in lc["sizes"]:
+        rows = [r for r in lc["rows"] if r["n"] == n]
+        mean = lambda k: sum(r[k] for r in rows) / len(rows)  # noqa: E731
+        diffs = ", ".join("%+.3f" % (r["mlp"] - max(r["logreg"], r["svm"])) for r in rows)
+        lines.append("| %s | %d | %.3f | %.3f | %.3f | %d | %s |" % (
+            "{:,}".format(n), rows[0]["n_eval_classes"], mean("logreg"), mean("svm"), mean("mlp"),
+            rows[0]["mlp_epochs"], diffs))
+    w = lc["first_size_where_mlp_beats_best_linear_in_every_repeat"]
+    lines += ["", "First size at which the MLP beats the better linear model in all three repeats: %s." % (w or "none")]
+    return "\n".join(lines) + "\n"
+
+
+def rejection_table():
+    r = load("rejection.json")
+    if r is None:
+        return None
+    lines = ["## Unseen populations (Zheng 68K rejection subset; threshold 0.7 on the top class probability)\n",
+             "| Left out | Unseen cells | Model | Unseen called Unknown (%) | Known called Unknown (%) | Most unseen cells assigned to |",
+             "|---|---|---|---|---|---|"]
+    for task, v in r.items():
+        for k, label in (("svm_rejection", "Linear SVM + rejection"), ("logreg", "Logistic regression"), ("mlp", "MLP")):
+            m = v["models"][k]
+            if k == "mlp":
+                u, kn = m["unseen_pct_rejected_mean"], m["known_pct_rejected_mean"]
+                counts = {}
+                for s in m["seeds"]:
+                    for c, n in s["unseen"]["assigned_to"].items():
+                        counts[c] = counts.get(c, 0) + n / len(m["seeds"])
+            else:
+                u, kn, counts = m["unseen"]["pct_rejected"], m["known"]["pct_rejected"], m["unseen"]["assigned_to"]
+            top = sorted(counts.items(), key=lambda x: -x[1])[0]
+            lines.append("| %s | %s | %s | %.1f | %.1f | %s (%.0f %% of unseen) |" % (
+                task, "{:,}".format(v["n_unseen"]), label, u, kn, top[0], 100 * top[1] / v["n_unseen"]))
+    return "\n".join(lines) + "\n"
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")   # the Windows console code page cannot print "−" or "±"
-    out = within_table()
-    if out:
-        with open(os.path.join(RES, "table_within.md"), "w", encoding="utf-8", newline="\n") as f:
-            f.write(out)
-        print(out)
+    for name, fn in (("table_within.md", within_table), ("table_grid.md", grid_table),
+                     ("table_learning_curve.md", curve_table), ("table_rejection.md", rejection_table)):
+        out = fn()
+        if out:
+            with open(os.path.join(RES, name), "w", encoding="utf-8", newline="\n") as f:
+                f.write(out)
+            print(out)
     return 0
 
 
