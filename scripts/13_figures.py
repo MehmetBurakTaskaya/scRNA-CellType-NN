@@ -1,6 +1,6 @@
 """Figures from the stored results. Nothing is fitted or predicted here.
 
-    python scripts/13_figures.py    -> figures/fig1..fig6 (.png and .pdf)
+    python scripts/13_figures.py    -> figures/fig0..fig6 (.png and .pdf)
 
 Colours: logistic regression, linear SVM (and its rejecting variant) and the MLP keep one colour each in
 every figure (blue, orange, aqua; a colour-blind-checked set); other models are grey. Magnitudes use a
@@ -58,6 +58,86 @@ def save(fig, name):
 def xgrid(ax):
     ax.xaxis.grid(True, color=GRID, linewidth=0.8)
     ax.set_axisbelow(True)
+
+
+def fig0_summary():
+    """The three main results in one picture, for the top of the README."""
+    e = load("test_metrics_within.json")["pairs"]["10Xv2->10Xv2"]
+    m, boot = e["metrics"], e["bootstrap"]
+    k10 = load("transfer_analysis.json")["k10"]
+    rej = load("rejection.json")["T cells"]
+    fig, (a, b, c) = plt.subplots(1, 3, figsize=(15, 4.0), gridspec_kw={"width_ratios": [1, 1, 1.35], "wspace": 0.45})
+
+    # A: within one protocol, the three main models
+    rows = [("mlp", "MLP"), ("svm", "Linear SVM"), ("logreg", "Logistic regression")]
+    for yi, (k, label) in enumerate(rows):
+        v = m[k]["median_f1"]
+        if k == "mlp":
+            a.errorbar(v, yi, xerr=m[k]["median_f1_sd"], color=INK, capsize=3, linewidth=1, zorder=2)
+        a.scatter(v, yi, s=110, color=COLOR[k], edgecolor=SURFACE, linewidth=1.5, zorder=3)
+        label_v = "%.3f ± %.3f" % (v, m[k]["median_f1_sd"]) if k == "mlp" else "%.3f" % v
+        a.text(v + (m[k]["median_f1_sd"] if k == "mlp" else 0) + 0.006, yi, label_v, va="center", color=INK2,
+               fontsize=9)
+    a.set_yticks(range(len(rows)), [label for _, label in rows])
+    a.set_xlim(0.85, 0.96)
+    a.set_ylim(-0.6, 2.6)
+    a.set_xlabel("Median F1, tested on a second donor")
+    a.set_title("Within one protocol: a tie", loc="left")
+    lr, sv = boot["mlp_minus_logreg"], boot["mlp_minus_svm"]
+    a.text(0, -0.2, "95 %% intervals of the difference include 0:\nMLP − LR  %+.3f [%+.3f, %+.3f]\nMLP − SVM  %+.3f [%+.3f, %+.3f]" % (
+        lr["mean"], lr["ci_low"], lr["ci_high"], sv["mean"], sv["ci_low"], sv["ci_high"]),
+        transform=a.transAxes, va="top", fontsize=8.5, color=INK2)
+    xgrid(a)
+
+    # B: across protocols, the drop against the gap between models
+    vals = [("Gap between\nthe three models", k10["median_model_gap"], ORANGE),
+            ("Drop when the\nprotocol changes", k10["median_drop"], BLUE)]
+    for yi, (label, v, col) in enumerate(vals):
+        b.barh(yi, v, color=col, height=0.55, edgecolor=SURFACE, linewidth=2)
+        b.text(v + 0.0015, yi, "%.3f" % v, va="center", color=INK2, fontsize=9)
+    b.set_yticks(range(len(vals)), [label for label, _, _ in vals])
+    b.set_xlim(0, 0.085)
+    b.set_ylim(-0.6, 1.6)
+    b.set_xlabel("Median F1 difference over 12 protocol pairs")
+    b.set_title("Across protocols: the protocol costs more", loc="left")
+    b.text(0, -0.2, "but only weakly: the drop exceeds the\nmodel gap in %d of %d pairs" % (
+        k10["pairs_drop_exceeds_gap"], k10["n_pairs"]), transform=b.transAxes, va="top", fontsize=8.5, color=INK2)
+    xgrid(b)
+
+    # C: unseen T cells, where they went
+    n = rej["n_unseen"]
+    def shares(k):
+        if k == "mlp":
+            seeds = rej["models"]["mlp"]["seeds"]
+            get = lambda lab: np.mean([s["unseen"]["assigned_to"].get(lab, 0) for s in seeds])  # noqa: E731
+            unk = rej["models"]["mlp"]["unseen_pct_rejected_mean"]
+        else:
+            d = rej["models"][k]["unseen"]["assigned_to"]
+            get = lambda lab: d.get(lab, 0)  # noqa: E731
+            unk = rej["models"][k]["unseen"]["pct_rejected"]
+        bcell, nk = 100 * get("CD19+ B") / n, 100 * get("CD56+ NK") / n
+        return [("B cell", bcell, "#6250d6"), ("NK cell", nk, "#e87ba4"), ("Unknown", unk, GREY),
+                ("other", max(0.0, 100 - bcell - nk - unk), GRID)]
+    crow = [("mlp", "MLP"), ("logreg", "Logistic regression"), ("svm_rejection", "Linear SVM\n+ rejection")]
+    for yi, (k, label) in enumerate(crow):
+        left = 0.0
+        for name, pct, col in shares(k):
+            c.barh(yi, pct, left=left, color=col, height=0.55, edgecolor=SURFACE, linewidth=2)
+            if pct >= 8:
+                c.text(left + pct / 2, yi, "%.0f %%" % pct, ha="center", va="center", fontsize=9,
+                       color="white" if name == "B cell" else INK)
+            left += pct
+    for name, x in (("B cell", 34), ("NK", 78), ("Unknown", 93)):
+        c.text(x, 2.42, name, ha="center", fontsize=8.5, color=INK2)
+    c.set_yticks(range(len(crow)), [label for _, label in crow])
+    c.set_xlim(0, 100)
+    c.set_ylim(-0.6, 2.75)
+    c.set_xlabel("%% of the %s T cells left out of training" % "{:,}".format(n))
+    c.set_title("Unseen cell types: confidently mislabelled", loc="left")
+    c.text(0, -0.2, "With every T cell left out of training, most were called B cells;\n"
+           "few were called Unknown (the source reported the same)", transform=c.transAxes, va="top",
+           fontsize=8.5, color=INK2)
+    save(fig, "fig0_summary")
 
 
 def fig1_within():
@@ -222,6 +302,7 @@ def fig6_rejection():
 
 
 def main():
+    fig0_summary()
     fig1_within()
     fig2_confusion()
     fig3_grid()

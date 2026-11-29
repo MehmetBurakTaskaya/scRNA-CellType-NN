@@ -1,5 +1,7 @@
 # Do simple classifiers match a neural network at scRNA-seq cell-type annotation?
 
+![Summary: within one protocol the three models tie; across protocols the protocol costs more than the model, weakly; T cells left out of training are mostly called B cells](figures/fig0_summary.png)
+
 ## What this repository shows
 
 - **The source's main finding holds under a stricter test.** Abdelaal et al. (2019) found that simple
@@ -405,7 +407,7 @@ scripts/pipeline.py         preprocessing, splits, models, metric (frozen)
 scripts/01-13_*.py          one script per step, in order
 tests/test_preprocess.py    leakage, split and metric tests
 results/                    frozen configuration, validation and test metrics, predictions, tables
-figures/                    fig1-fig6 (png and pdf)
+figures/                    fig0 (summary) to fig6, png and pdf
 docs/data-dictionary.md     every count, and where the labels come from
 notebook/walkthrough.ipynb  the results in reading order, executed
 ```
