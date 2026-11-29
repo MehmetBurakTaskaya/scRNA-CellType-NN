@@ -1,5 +1,29 @@
 # Do simple classifiers match a neural network at scRNA-seq cell-type annotation?
 
+## What this repository shows
+
+- **The source's main finding holds under a stricter test.** Abdelaal et al. (2019) found that simple
+  general-purpose classifiers match or beat complex and deep-learning ones. Here a small neural network did
+  not beat logistic regression or a linear SVM: the comparison is a statistical tie. The test here is
+  stricter than the source's in three ways:
+  - every model was trained on one donor and tested on a different donor, where the source split cells,
+    not donors, between training and test;
+  - the analysis plan and settings were fixed before any test cell was predicted;
+  - the test set was used once.
+- **The source's unseen-cell-type result was reproduced exactly.** With all T cells left out of training,
+  the linear SVM labelled 69 % of them as B cells, confidently.
+- **Two secondary results did not reproduce, and the reasons are known.**
+  - The linear SVM was not faster than the network. The network here has a single hidden layer and stopped
+    after two epochs; the source compared the SVM with much heavier deep models.
+  - The hardest test protocol was CEL-Seq2, not Smart-seq2. The test design differs: every test here is
+    on a second donor.
+- **The stricter design shows three things the source does not report.**
+  - The rejection option mostly flags ambiguity between known T-cell subtypes, not new cell types: it also
+    rejected 57–70 % of the subtypes it had been trained on.
+  - The network is the least robust model when the protocol changes.
+  - Changing only the SVM's preprocessing moved its score by 0.06 (0.887 → 0.944). That is more than the
+    largest gap between the three main models (0.047).
+
 A small multilayer perceptron (MLP) is compared with multinomial logistic regression, a linear SVM (with
 and without a rejection option), a nearest-centroid classifier and kNN on peripheral blood mononuclear
 cell (PBMC) single-cell RNA-seq, first within one protocol and then across protocols, on donor-level
