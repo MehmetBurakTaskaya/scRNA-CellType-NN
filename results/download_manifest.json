@@ -1,0 +1,154 @@
+{
+ "Inter-dataset/PbmcBench/Statisitics.xlsx": {
+  "bytes": 13601,
+  "compressed_bytes": 10902,
+  "sha256": "f15e6b694f770eeb850b412ffbd0660307080e35933023c9fbba4f0cf971490c",
+  "crc32": "d093645b",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Inter-dataset/PbmcBench/10Xv2/10Xv2_pbmc1Labels.csv": {
+  "bytes": 373141,
+  "compressed_bytes": 10004,
+  "sha256": "96342bd9f11233c9d593dcc31629a09352a54362383a449540afd2c09f1e07c3",
+  "crc32": "98f81d1b",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Inter-dataset/PbmcBench/10Xv3/10Xv3_pbmc1Labels.csv": {
+  "bytes": 319871,
+  "compressed_bytes": 7266,
+  "sha256": "937587288218c35587bba91c3282e2e4d8f15a6460b9c810580d2aabc99b24ae",
+  "crc32": "2c0c83d3",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Inter-dataset/PbmcBench/CEL-Seq/CL_pbmc1Labels.csv": {
+  "bytes": 320454,
+  "compressed_bytes": 7189,
+  "sha256": "58b1d66a7cad5beb74c0f631327edf37dc884148022195402df576f743ba0b02",
+  "crc32": "18d7d6fd",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Inter-dataset/PbmcBench/Drop-Seq/DR_pbmc1Labels.csv": {
+  "bytes": 372218,
+  "compressed_bytes": 8066,
+  "sha256": "3dc7089c8c021643357282a5a6ff65e4618e658a24b249fe85d526dcfd5656ee",
+  "crc32": "332a203a",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Inter-dataset/PbmcBench/inDrop/iD_pbmc1Labels.csv": {
+  "bytes": 347843,
+  "compressed_bytes": 6902,
+  "sha256": "6ed5f202f318e648ef452cdd47d2c15353001715dc60378ebb6dfbffb70ae6d1",
+  "crc32": "fe03766a",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Inter-dataset/PbmcBench/Smart-Seq2/SM2_pbmc1Labels.csv": {
+  "bytes": 301647,
+  "compressed_bytes": 6088,
+  "sha256": "a62be0a064a16626c0648ff09a8dd3c2970788cef21691aaf9c6f5ce05abc1a3",
+  "crc32": "04b22c4f",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Inter-dataset/PbmcBench/Seq-Well/SW_pbmc1Labels.csv": {
+  "bytes": 303600,
+  "compressed_bytes": 6274,
+  "sha256": "8583820585803ed0de2817e61cf2349c69034a5da62d579f0db3423e15411b1c",
+  "crc32": "04644ab5",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Inter-dataset/PbmcBench/ReadME.txt": {
+  "bytes": 1805,
+  "compressed_bytes": 775,
+  "sha256": "8f3add7cb7e00cd61e9644ad38f9a47bfb1b3c67829a17d4b2f9c19b5e722e3c",
+  "crc32": "422532f7",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Intra-dataset/Zheng 68K/Labels.csv": {
+  "bytes": 1332651,
+  "compressed_bytes": 54404,
+  "sha256": "82450a970b1fca8bb7d657625b92f5e942700b14ddc86acda87288e04b69b9dc",
+  "crc32": "c51965aa",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Intra-dataset/Zheng sorted/Labels.csv": {
+  "bytes": 364004,
+  "compressed_bytes": 1114,
+  "sha256": "9714d1495916fdec4f139ab9f0b896da9bc5b00f3dc1771d92b25b8dee98a602",
+  "crc32": "f6a02714",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Scalability/ReadME.txt": {
+  "bytes": 526,
+  "compressed_bytes": 299,
+  "sha256": "f5d40e0252757506e6186ceb462fe2ab1780a599a4c94e8d3e29204ee1099416",
+  "crc32": "f556984a",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Inter-dataset/PbmcBench/Prior-knowledge-classifiers data/Marker_Genes_Classifiers_data.csv": {
+  "bytes": 2086934162,
+  "compressed_bytes": 56237293,
+  "sha256": "1d2a547196fb3b03b8379445a2cffc389f394e9c6e44613bae12e7f42af57201",
+  "crc32": "facbaea3",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Inter-dataset/PbmcBench/Prior-knowledge-classifiers data/Marker_Genes_Classifiers_Labels.csv": {
+  "bytes": 491368,
+  "compressed_bytes": 11890,
+  "sha256": "06c9e3e41f5a23158416a00a37a96ca69753e94707b2f42f57819d66cf6dcd3a",
+  "crc32": "ec2894b6",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Intra-dataset/Zheng sorted/Filtered_DownSampled_SortedPBMC_data.csv": {
+  "bytes": 879373238,
+  "compressed_bytes": 27163607,
+  "sha256": "7415dba572f3cb96a544e9e2967901ccb2ab12081e7872f3207572ba1af69cf6",
+  "crc32": "bcb02528",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Rejection/Unseen populations/Rejection_data.csv": {
+  "bytes": 299464565,
+  "compressed_bytes": 9052913,
+  "sha256": "840f9595927bc008a71a7ec31f366f1b66ced2a4e8fe3b0466d5cadfd2533905",
+  "crc32": "e52a4a13",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Rejection/Unseen populations/Rejection_Labels.csv": {
+  "bytes": 148150,
+  "compressed_bytes": 6316,
+  "sha256": "884777a275db950ad29a6c38d27d96cd61bf85a8a0fa64811ce0330dfbc69c55",
+  "crc32": "91afdb6e",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Rejection/Unseen populations/Statistics.xlsx": {
+  "bytes": 9421,
+  "compressed_bytes": 6402,
+  "sha256": "cd2ed4ec3d7fdf3b9ec5fb1227c271c4424e923c02fd0848aaf4d62e20388f39",
+  "crc32": "382e4a82",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ },
+ "Rejection/Unseen populations/ReadME.txt": {
+  "bytes": 550,
+  "compressed_bytes": 297,
+  "sha256": "188db20b20f427b7cf1cacfa05b80680dff1f83584f03c1b5660a2617175b4cc",
+  "crc32": "351083f0",
+  "fetched": "2026-11-29",
+  "source": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1"
+ }
+}

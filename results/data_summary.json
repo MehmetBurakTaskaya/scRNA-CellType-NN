@@ -1,0 +1,288 @@
+{
+ "pbmcbench": {
+  "cells": 30975,
+  "genes_in_table": 33626,
+  "genes_detected": 29614,
+  "median_genes_per_cell": 769.0,
+  "median_counts_per_cell": 1623.0,
+  "nonzero_fraction": 0.026415367024258247,
+  "labels": {
+   "B cell": 5020,
+   "CD14+ monocyte": 5550,
+   "CD16+ monocyte": 804,
+   "CD4+ T cell": 7391,
+   "Cytotoxic T cell": 9071,
+   "Dendritic cell": 433,
+   "Megakaryocyte": 977,
+   "Natural killer cell": 1565,
+   "Plasmacytoid dendritic cell": 164
+  },
+  "groups": {
+   "10Xv2.pbmc1": {
+    "cells": 6444,
+    "genes_detected": 22280,
+    "median_genes_per_cell": 849.0,
+    "median_counts_per_cell": 2234.0,
+    "labels": {
+     "B cell": 676,
+     "CD14+ monocyte": 1019,
+     "CD16+ monocyte": 175,
+     "CD4+ T cell": 1458,
+     "Cytotoxic T cell": 2128,
+     "Dendritic cell": 88,
+     "Megakaryocyte": 433,
+     "Natural killer cell": 429,
+     "Plasmacytoid dendritic cell": 38
+    }
+   },
+   "10Xv2.pbmc2": {
+    "cells": 3362,
+    "genes_detected": 22723,
+    "median_genes_per_cell": 1109.0,
+    "median_counts_per_cell": 2626.0,
+    "labels": {
+     "B cell": 862,
+     "CD14+ monocyte": 436,
+     "CD16+ monocyte": 50,
+     "CD4+ T cell": 963,
+     "Cytotoxic T cell": 694,
+     "Dendritic cell": 76,
+     "Megakaryocyte": 32,
+     "Natural killer cell": 219,
+     "Plasmacytoid dendritic cell": 30
+    }
+   },
+   "10Xv3.pbmc1": {
+    "cells": 3222,
+    "genes_detected": 21905,
+    "median_genes_per_cell": 1484.0,
+    "median_counts_per_cell": 4507.5,
+    "labels": {
+     "B cell": 346,
+     "CD14+ monocyte": 354,
+     "CD16+ monocyte": 98,
+     "CD4+ T cell": 960,
+     "Cytotoxic T cell": 962,
+     "Dendritic cell": 38,
+     "Megakaryocyte": 270,
+     "Natural killer cell": 194
+    }
+   },
+   "CEL-Seq2.pbmc1": {
+    "cells": 253,
+    "genes_detected": 20041,
+    "median_genes_per_cell": 2714.0,
+    "median_counts_per_cell": 6152.0,
+    "labels": {
+     "B cell": 14,
+     "CD14+ monocyte": 20,
+     "CD16+ monocyte": 21,
+     "CD4+ T cell": 67,
+     "Cytotoxic T cell": 103,
+     "Megakaryocyte": 18,
+     "Natural killer cell": 10
+    }
+   },
+   "CEL-Seq2.pbmc2": {
+    "cells": 273,
+    "genes_detected": 20133,
+    "median_genes_per_cell": 2549.0,
+    "median_counts_per_cell": 5784.0,
+    "labels": {
+     "B cell": 66,
+     "CD14+ monocyte": 11,
+     "CD4+ T cell": 93,
+     "Cytotoxic T cell": 71,
+     "Natural killer cell": 32
+    }
+   },
+   "Drop-seq.pbmc1": {
+    "cells": 3222,
+    "genes_detected": 19922,
+    "median_genes_per_cell": 633.0,
+    "median_counts_per_cell": 1120.5,
+    "labels": {
+     "B cell": 477,
+     "CD14+ monocyte": 232,
+     "CD16+ monocyte": 149,
+     "CD4+ T cell": 889,
+     "Cytotoxic T cell": 1189,
+     "Dendritic cell": 46,
+     "Megakaryocyte": 27,
+     "Natural killer cell": 185,
+     "Plasmacytoid dendritic cell": 28
+    }
+   },
+   "Drop-seq.pbmc2": {
+    "cells": 3362,
+    "genes_detected": 21980,
+    "median_genes_per_cell": 915.5,
+    "median_counts_per_cell": 1837.0,
+    "labels": {
+     "B cell": 928,
+     "CD14+ monocyte": 125,
+     "CD16+ monocyte": 49,
+     "CD4+ T cell": 1172,
+     "Cytotoxic T cell": 789,
+     "Natural killer cell": 299
+    }
+   },
+   "Seq-Well.pbmc1": {
+    "cells": 3176,
+    "genes_detected": 21059,
+    "median_genes_per_cell": 514.5,
+    "median_counts_per_cell": 846.0,
+    "labels": {
+     "B cell": 387,
+     "CD14+ monocyte": 1132,
+     "CD4+ T cell": 435,
+     "Cytotoxic T cell": 1121,
+     "Dendritic cell": 37,
+     "Megakaryocyte": 38,
+     "Plasmacytoid dendritic cell": 26
+    }
+   },
+   "Seq-Well.pbmc2": {
+    "cells": 551,
+    "genes_detected": 14220,
+    "median_genes_per_cell": 371.0,
+    "median_counts_per_cell": 577.0,
+    "labels": {
+     "B cell": 140,
+     "CD14+ monocyte": 123,
+     "CD4+ T cell": 131,
+     "Cytotoxic T cell": 157
+    }
+   },
+   "Smart-Seq2.pbmc1": {
+    "cells": 253,
+    "genes_detected": 22617,
+    "median_genes_per_cell": 2399.0,
+    "median_counts_per_cell": 385417.0,
+    "labels": {
+     "B cell": 22,
+     "CD14+ monocyte": 34,
+     "CD16+ monocyte": 8,
+     "CD4+ T cell": 58,
+     "Cytotoxic T cell": 117,
+     "Megakaryocyte": 14
+    }
+   },
+   "Smart-Seq2.pbmc2": {
+    "cells": 273,
+    "genes_detected": 23226,
+    "median_genes_per_cell": 2627.0,
+    "median_counts_per_cell": 290721.0,
+    "labels": {
+     "B cell": 57,
+     "CD14+ monocyte": 26,
+     "CD16+ monocyte": 10,
+     "CD4+ T cell": 54,
+     "Cytotoxic T cell": 76,
+     "Natural killer cell": 50
+    }
+   },
+   "inDrop.pbmc1": {
+    "cells": 3222,
+    "genes_detected": 17159,
+    "median_genes_per_cell": 255.0,
+    "median_counts_per_cell": 364.0,
+    "labels": {
+     "B cell": 374,
+     "CD14+ monocyte": 1006,
+     "CD16+ monocyte": 108,
+     "CD4+ T cell": 512,
+     "Cytotoxic T cell": 1108,
+     "Megakaryocyte": 104,
+     "Plasmacytoid dendritic cell": 10
+    }
+   },
+   "inDrop.pbmc2": {
+    "cells": 3362,
+    "genes_detected": 18482,
+    "median_genes_per_cell": 565.0,
+    "median_counts_per_cell": 1104.0,
+    "labels": {
+     "B cell": 671,
+     "CD14+ monocyte": 1032,
+     "CD16+ monocyte": 136,
+     "CD4+ T cell": 599,
+     "Cytotoxic T cell": 556,
+     "Dendritic cell": 148,
+     "Megakaryocyte": 41,
+     "Natural killer cell": 147,
+     "Plasmacytoid dendritic cell": 32
+    }
+   }
+  },
+  "counts_are_integer": true,
+  "h5ad_bytes": 224076562,
+  "runs": {
+   "10Xv2.pbmc1.A": 3222,
+   "10Xv2.pbmc1.B": 3222,
+   "10Xv2.pbmc2.-": 3362,
+   "10Xv3.pbmc1.-": 3222,
+   "CEL-Seq2.pbmc1.plate1": 62,
+   "CEL-Seq2.pbmc1.plate2": 68,
+   "CEL-Seq2.pbmc1.plate3": 66,
+   "CEL-Seq2.pbmc1.plate4": 57,
+   "CEL-Seq2.pbmc2.plate1": 69,
+   "CEL-Seq2.pbmc2.plate2": 70,
+   "CEL-Seq2.pbmc2.plate3": 73,
+   "CEL-Seq2.pbmc2.plate4": 61,
+   "Drop-seq.pbmc1.-": 3222,
+   "Drop-seq.pbmc2.-": 3362,
+   "Seq-Well.pbmc1.-": 3176,
+   "Seq-Well.pbmc2.-": 551,
+   "Smart-Seq2.pbmc1.-": 253,
+   "Smart-Seq2.pbmc2.-": 273,
+   "inDrop.pbmc1.-": 3222,
+   "inDrop.pbmc2.-": 3362
+  }
+ },
+ "zheng_sorted": {
+  "cells": 20000,
+  "genes_in_table": 21952,
+  "genes_detected": 19464,
+  "median_genes_per_cell": 549.0,
+  "median_counts_per_cell": 1403.0,
+  "nonzero_fraction": 0.02892007561953353,
+  "labels": {
+   "CD14+ Monocyte": 2000,
+   "CD19+ B": 2000,
+   "CD34+": 2000,
+   "CD4+ T Helper2": 2000,
+   "CD4+/CD25 T Reg": 2000,
+   "CD4+/CD45RA+/CD25- Naive T": 2000,
+   "CD4+/CD45RO+ Memory": 2000,
+   "CD56+ NK": 2000,
+   "CD8+ Cytotoxic T": 2000,
+   "CD8+/CD45RA+ Naive Cytotoxic": 2000
+  },
+  "counts_are_integer": true,
+  "h5ad_bytes": 103668184
+ },
+ "zheng68k_rejection": {
+  "cells": 7331,
+  "genes_in_table": 20387,
+  "genes_detected": 16379,
+  "median_genes_per_cell": 530.0,
+  "median_counts_per_cell": 1312.0,
+  "nonzero_fraction": 0.027255306584738494,
+  "labels": {
+   "CD14+ Monocyte": 216,
+   "CD19+ B": 620,
+   "CD34+": 21,
+   "CD4+ T Helper2": 11,
+   "CD4+/CD25 T Reg": 680,
+   "CD4+/CD45RA+/CD25- Naive T": 207,
+   "CD4+/CD45RO+ Memory": 337,
+   "CD56+ NK": 947,
+   "CD8+ Cytotoxic T": 2257,
+   "CD8+/CD45RA+ Naive Cytotoxic": 1818,
+   "Dendritic": 217
+  },
+  "counts_are_integer": true,
+  "h5ad_bytes": 33924427
+ }
+}

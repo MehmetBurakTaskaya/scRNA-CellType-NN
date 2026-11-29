@@ -1,0 +1,792 @@
+{
+ "url": "https://zenodo.org/records/3357167/files/scRNAseq_Benchmark_datasets.zip?download=1",
+ "zip_size": 3671466589,
+ "zip_md5": "b799a660b8bcaf5f3580a9b6f9372e5b",
+ "members": [
+  {
+   "name": "Inter-dataset/PbmcBench/Statisitics.xlsx",
+   "compressed": 10902,
+   "size": 13601
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/10Xv2/Genes_Garnett.csv",
+   "compressed": 84602,
+   "size": 180615
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/10Xv2/10Xv2_pbmc1.csv",
+   "compressed": 38171193,
+   "size": 1034219637
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/10Xv2/10Xv2_pbmc1_folds.RData",
+   "compressed": 3196,
+   "size": 49099
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/10Xv2/10Xv2_pbmc1Labels.csv",
+   "compressed": 10004,
+   "size": 373141
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/10Xv2/Garnett_hsPBMC_markers.txt",
+   "compressed": 395,
+   "size": 851
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/10Xv3/Genes_Garnett.csv",
+   "compressed": 83001,
+   "size": 177190
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/10Xv3/10Xv3_pbmc1.csv",
+   "compressed": 31209628,
+   "size": 864785591
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/10Xv3/10Xv3_pbmc1_folds.RData",
+   "compressed": 3084,
+   "size": 41730
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/10Xv3/10Xv3_pbmc1Labels.csv",
+   "compressed": 7266,
+   "size": 319871
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/10Xv3/Garnett_hsPBMC_markers.txt",
+   "compressed": 395,
+   "size": 851
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/CEL-Seq/Genes_Garnett.csv",
+   "compressed": 75469,
+   "size": 158460
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/CEL-Seq/CL_pbmc1.csv",
+   "compressed": 30814648,
+   "size": 793918104
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/CEL-Seq/CL_pbmc1_folds.RData",
+   "compressed": 3097,
+   "size": 41857
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/CEL-Seq/CL_pbmc1Labels.csv",
+   "compressed": 7189,
+   "size": 320454
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/CEL-Seq/Garnett_hsPBMC_markers.txt",
+   "compressed": 395,
+   "size": 851
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Drop-Seq/Genes_Garnett.csv",
+   "compressed": 74627,
+   "size": 156462
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Drop-Seq/DR_pbmc1.csv",
+   "compressed": 36571198,
+   "size": 924895636
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Drop-Seq/DR_pbmc1_folds.RData",
+   "compressed": 3198,
+   "size": 49103
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Drop-Seq/DR_pbmc1Labels.csv",
+   "compressed": 8066,
+   "size": 372218
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Drop-Seq/Garnett_hsPBMC_markers.txt",
+   "compressed": 395,
+   "size": 851
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/inDrop/Genes_Garnett.csv",
+   "compressed": 63438,
+   "size": 128778
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/inDrop/iD_pbmc1.csv",
+   "compressed": 31176596,
+   "size": 751447579
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/inDrop/iD_pbmc1_folds.RData",
+   "compressed": 3186,
+   "size": 46271
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/inDrop/iD_pbmc1Labels.csv",
+   "compressed": 6902,
+   "size": 347843
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/inDrop/Garnett_hsPBMC_markers.txt",
+   "compressed": 395,
+   "size": 851
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Smart-Seq2/Garnett_hsPBMC_markers.txt",
+   "compressed": 395,
+   "size": 851
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Smart-Seq2/Genes_Garnett.csv",
+   "compressed": 85944,
+   "size": 183819
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Smart-Seq2/SM2_pbmc1.csv",
+   "compressed": 30603720,
+   "size": 856988270
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Smart-Seq2/SM2_pbmc1_folds.RData",
+   "compressed": 2987,
+   "size": 40111
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Smart-Seq2/SM2_pbmc1Labels.csv",
+   "compressed": 6088,
+   "size": 301647
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Seq-Well/SW_pbmc1Labels.csv",
+   "compressed": 6274,
+   "size": 303600
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Seq-Well/Garnett_hsPBMC_markers.txt",
+   "compressed": 395,
+   "size": 851
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Seq-Well/Genes_Garnett.csv",
+   "compressed": 79686,
+   "size": 169111
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Seq-Well/SW_pbmc1.csv",
+   "compressed": 28824535,
+   "size": 800862672
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Seq-Well/SW_pbmc1_folds.RData",
+   "compressed": 3001,
+   "size": 40277
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/SCINA data/SCINA_data.csv",
+   "compressed": 21646316,
+   "size": 819978545
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/SCINA data/SCINA_Gene_signature.csv",
+   "compressed": 296,
+   "size": 651
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/SCINA data/SCINA_Labels.csv",
+   "compressed": 2141,
+   "size": 161769
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Prior-knowledge-classifiers data/Garnett_pretrained_classifier",
+   "compressed": 1998308,
+   "size": 2001934
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Prior-knowledge-classifiers data/Genes_Garnett.csv",
+   "compressed": 132021,
+   "size": 301256
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Prior-knowledge-classifiers data/Marker_Genes_Classifiers_data.csv",
+   "compressed": 56237293,
+   "size": 2086934162
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Prior-knowledge-classifiers data/moana_pbmc_classifier.pickle",
+   "compressed": 82286752,
+   "size": 89600353
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Prior-knowledge-classifiers data/Marker_Genes_Classifiers_Labels.csv",
+   "compressed": 11890,
+   "size": 491368
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Prior-knowledge-classifiers data/DigitalCellSorter/CIBERSORT.xlsx",
+   "compressed": 25693,
+   "size": 51367
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Prior-knowledge-classifiers data/DigitalCellSorter/CIBERSORT_B_SUB.xlsx",
+   "compressed": 19469,
+   "size": 23071
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Prior-knowledge-classifiers data/DigitalCellSorter/CIBERSORT_merged.xlsx",
+   "compressed": 10149,
+   "size": 11505
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Prior-knowledge-classifiers data/DigitalCellSorter/CIBERSORT_T_SUB.xlsx",
+   "compressed": 24402,
+   "size": 29588
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/Prior-knowledge-classifiers data/DigitalCellSorter/CIBERSORT_B_SUB_merged.xlsx",
+   "compressed": 5427,
+   "size": 6000
+  },
+  {
+   "name": "Inter-dataset/PbmcBench/ReadME.txt",
+   "compressed": 775,
+   "size": 1805
+  },
+  {
+   "name": "Inter-dataset/CellBench/Combined_10x_CelSeq2_5cl_data.csv",
+   "compressed": 17814630,
+   "size": 88478333
+  },
+  {
+   "name": "Inter-dataset/CellBench/CV_folds.RData",
+   "compressed": 1431,
+   "size": 9107
+  },
+  {
+   "name": "Inter-dataset/CellBench/Labels.csv",
+   "compressed": 2423,
+   "size": 37598
+  },
+  {
+   "name": "Inter-dataset/CellBench/Statistics.xlsx",
+   "compressed": 6321,
+   "size": 9357
+  },
+  {
+   "name": "Inter-dataset/CellBench/ReadME.txt",
+   "compressed": 331,
+   "size": 655
+  },
+  {
+   "name": "Inter-dataset/Brain/MouseALM_HumanMTG/MouseALM_HumanMTG.csv",
+   "compressed": 298676450,
+   "size": 922393549
+  },
+  {
+   "name": "Inter-dataset/Brain/MouseALM_HumanMTG/MouseALM_HumanMTG_folds.RData",
+   "compressed": 5307,
+   "size": 94401
+  },
+  {
+   "name": "Inter-dataset/Brain/MouseALM_HumanMTG/MouseALM_HumanMTG_Labels3.csv",
+   "compressed": 4695,
+   "size": 266529
+  },
+  {
+   "name": "Inter-dataset/Brain/MouseALM_HumanMTG/MouseALM_HumanMTG_Labels34.csv",
+   "compressed": 20509,
+   "size": 280468
+  },
+  {
+   "name": "Inter-dataset/Brain/MouseV1_HumanMTG/MouseV1_HumanMTG.csv",
+   "compressed": 358167500,
+   "size": 1108083112
+  },
+  {
+   "name": "Inter-dataset/Brain/MouseV1_HumanMTG/MouseV1_HumanMTG_folds.RData",
+   "compressed": 6225,
+   "size": 112788
+  },
+  {
+   "name": "Inter-dataset/Brain/MouseV1_HumanMTG/MouseV1_HumanMTG_Labels3.csv",
+   "compressed": 5273,
+   "size": 319605
+  },
+  {
+   "name": "Inter-dataset/Brain/MouseV1_HumanMTG/MouseV1_HumanMTG_Labels34.csv",
+   "compressed": 23211,
+   "size": 331905
+  },
+  {
+   "name": "Inter-dataset/Brain/ReadME.txt",
+   "compressed": 465,
+   "size": 1060
+  },
+  {
+   "name": "Inter-dataset/Brain/MouseV1_MouseALM/MouseV1_MouseALM.csv",
+   "compressed": 436570232,
+   "size": 1989610775
+  },
+  {
+   "name": "Inter-dataset/Brain/MouseV1_MouseALM/MouseV1_MouseALM_folds.RData",
+   "compressed": 4907,
+   "size": 87077
+  },
+  {
+   "name": "Inter-dataset/Brain/MouseV1_MouseALM/MouseV1_MouseALM_Labels3.csv",
+   "compressed": 2397,
+   "size": 248235
+  },
+  {
+   "name": "Inter-dataset/Brain/MouseV1_MouseALM/MouseV1_MouseALM_Labels34.csv",
+   "compressed": 16884,
+   "size": 245387
+  },
+  {
+   "name": "Inter-dataset/Brain/MouseV1_MouseALM_HumanMTG/MouseV1_MouseALM_HumanMTG.csv",
+   "compressed": 481455945,
+   "size": 1461081240
+  },
+  {
+   "name": "Inter-dataset/Brain/MouseV1_MouseALM_HumanMTG/MouseV1_MouseALM_HumanMTG_folds.RData",
+   "compressed": 11303,
+   "size": 221944
+  },
+  {
+   "name": "Inter-dataset/Brain/MouseV1_MouseALM_HumanMTG/MouseV1_MouseALM_HumanMTG_Labels34.csv",
+   "compressed": 30221,
+   "size": 428878
+  },
+  {
+   "name": "Inter-dataset/Brain/MouseV1_MouseALM_HumanMTG/MouseV1_MouseALM_HumanMTG_Labels3.csv",
+   "compressed": 6183,
+   "size": 417183
+  },
+  {
+   "name": "Inter-dataset/Brain/Statistics.xlsx",
+   "compressed": 6576,
+   "size": 9601
+  },
+  {
+   "name": "Inter-dataset/Pancreatic/Combined_HumanPancreas_data_aligned.csv",
+   "compressed": 380050517,
+   "size": 1297047045
+  },
+  {
+   "name": "Inter-dataset/Pancreatic/CV_folds.RData",
+   "compressed": 4306,
+   "size": 68940
+  },
+  {
+   "name": "Inter-dataset/Pancreatic/Labels.csv",
+   "compressed": 3779,
+   "size": 87653
+  },
+  {
+   "name": "Inter-dataset/Pancreatic/Combined_HumanPancreas_data.csv",
+   "compressed": 64385814,
+   "size": 463236134
+  },
+  {
+   "name": "Inter-dataset/Pancreatic/Statistics.xlsx",
+   "compressed": 6439,
+   "size": 9455
+  },
+  {
+   "name": "Inter-dataset/Pancreatic/ReadME.txt",
+   "compressed": 289,
+   "size": 584
+  },
+  {
+   "name": "Intra-dataset/AMB/Labels.csv",
+   "compressed": 23180,
+   "size": 533724
+  },
+  {
+   "name": "Intra-dataset/AMB/Filtered_mouse_allen_brain_data.csv",
+   "compressed": 266470738,
+   "size": 1253509128
+  },
+  {
+   "name": "Intra-dataset/Pancreatic_data/Muraro/Filtered_Muraro_HumanPancreas_data.csv",
+   "compressed": 16912829,
+   "size": 239714383
+  },
+  {
+   "name": "Intra-dataset/Pancreatic_data/Muraro/Labels.csv",
+   "compressed": 1511,
+   "size": 18938
+  },
+  {
+   "name": "Intra-dataset/Pancreatic_data/Segerstolpe/Labels.csv",
+   "compressed": 1586,
+   "size": 19925
+  },
+  {
+   "name": "Intra-dataset/Pancreatic_data/Segerstolpe/Filtered_Segerstolpe_HumanPancreas_data.csv",
+   "compressed": 23903840,
+   "size": 107510174
+  },
+  {
+   "name": "Intra-dataset/Pancreatic_data/Xin/Labels.csv",
+   "compressed": 90,
+   "size": 12580
+  },
+  {
+   "name": "Intra-dataset/Pancreatic_data/Xin/Filtered_Xin_HumanPancreas_data.csv",
+   "compressed": 36846161,
+   "size": 143466829
+  },
+  {
+   "name": "Intra-dataset/Pancreatic_data/Baron Human/Labels.csv",
+   "compressed": 5880,
+   "size": 84408
+  },
+  {
+   "name": "Intra-dataset/Pancreatic_data/Baron Human/Filtered_Baron_HumanPancreas_data.csv",
+   "compressed": 23431828,
+   "size": 300944771
+  },
+  {
+   "name": "Intra-dataset/Pancreatic_data/Baron Mouse/Filtered_MousePancreas_data.csv",
+   "compressed": 4366517,
+   "size": 56320927
+  },
+  {
+   "name": "Intra-dataset/Pancreatic_data/Baron Mouse/Labels.csv",
+   "compressed": 1372,
+   "size": 18252
+  },
+  {
+   "name": "Intra-dataset/TM/rank_genes_dropouts.csv",
+   "compressed": 221904,
+   "size": 538190
+  },
+  {
+   "name": "Intra-dataset/TM/Filtered_TM_data.csv",
+   "compressed": 161874159,
+   "size": 2180342416
+  },
+  {
+   "name": "Intra-dataset/TM/Labels.csv",
+   "compressed": 29931,
+   "size": 990734
+  },
+  {
+   "name": "Intra-dataset/Zheng 68K/Garnett_hsPBMC_markers.txt",
+   "compressed": 395,
+   "size": 851
+  },
+  {
+   "name": "Intra-dataset/Zheng 68K/Garnett_pretrained_classifier",
+   "compressed": 1998308,
+   "size": 2001934
+  },
+  {
+   "name": "Intra-dataset/Zheng 68K/Labels.csv",
+   "compressed": 54404,
+   "size": 1332651
+  },
+  {
+   "name": "Intra-dataset/Zheng 68K/moana_pbmc_classifier.pickle",
+   "compressed": 82286752,
+   "size": 89600353
+  },
+  {
+   "name": "Intra-dataset/Zheng 68K/SCINA_Gene_signature.csv",
+   "compressed": 156,
+   "size": 203
+  },
+  {
+   "name": "Intra-dataset/Zheng 68K/Filtered_68K_PBMC_data.csv",
+   "compressed": 80712712,
+   "size": 2692083993
+  },
+  {
+   "name": "Intra-dataset/Zheng 68K/Garnett_gene_names.csv",
+   "compressed": 84181,
+   "size": 203324
+  },
+  {
+   "name": "Intra-dataset/Zheng 68K/DigitalCellSorter/CIBERSORT.xlsx",
+   "compressed": 25693,
+   "size": 51367
+  },
+  {
+   "name": "Intra-dataset/Zheng 68K/DigitalCellSorter/CIBERSORT_B_SUB.xlsx",
+   "compressed": 19469,
+   "size": 23071
+  },
+  {
+   "name": "Intra-dataset/Zheng 68K/DigitalCellSorter/CIBERSORT_merged.xlsx",
+   "compressed": 10149,
+   "size": 11505
+  },
+  {
+   "name": "Intra-dataset/Zheng 68K/DigitalCellSorter/CIBERSORT_T_SUB.xlsx",
+   "compressed": 24402,
+   "size": 29588
+  },
+  {
+   "name": "Intra-dataset/Zheng 68K/DigitalCellSorter/CIBERSORT_B_SUB_merged.xlsx",
+   "compressed": 5427,
+   "size": 6000
+  },
+  {
+   "name": "Intra-dataset/Zheng sorted/Garnett_hsPBMC_markers.txt",
+   "compressed": 395,
+   "size": 851
+  },
+  {
+   "name": "Intra-dataset/Zheng sorted/Garnett_pretrained_classifier",
+   "compressed": 1998308,
+   "size": 2001934
+  },
+  {
+   "name": "Intra-dataset/Zheng sorted/moana_pbmc_classifier.pickle",
+   "compressed": 82286752,
+   "size": 89600353
+  },
+  {
+   "name": "Intra-dataset/Zheng sorted/SCINA_Gene_signature.csv",
+   "compressed": 156,
+   "size": 203
+  },
+  {
+   "name": "Intra-dataset/Zheng sorted/Filtered_DownSampled_SortedPBMC_data.csv",
+   "compressed": 27163607,
+   "size": 879373238
+  },
+  {
+   "name": "Intra-dataset/Zheng sorted/Garnett_gene_names.csv",
+   "compressed": 84200,
+   "size": 177900
+  },
+  {
+   "name": "Intra-dataset/Zheng sorted/Labels.csv",
+   "compressed": 1114,
+   "size": 364004
+  },
+  {
+   "name": "Intra-dataset/Zheng sorted/DigitalCellSorter/CIBERSORT.xlsx",
+   "compressed": 25693,
+   "size": 51367
+  },
+  {
+   "name": "Intra-dataset/Zheng sorted/DigitalCellSorter/CIBERSORT_B_SUB.xlsx",
+   "compressed": 19469,
+   "size": 23071
+  },
+  {
+   "name": "Intra-dataset/Zheng sorted/DigitalCellSorter/CIBERSORT_merged.xlsx",
+   "compressed": 10149,
+   "size": 11505
+  },
+  {
+   "name": "Intra-dataset/Zheng sorted/DigitalCellSorter/CIBERSORT_T_SUB.xlsx",
+   "compressed": 24402,
+   "size": 29588
+  },
+  {
+   "name": "Intra-dataset/Zheng sorted/DigitalCellSorter/CIBERSORT_B_SUB_merged.xlsx",
+   "compressed": 5427,
+   "size": 6000
+  },
+  {
+   "name": "Intra-dataset/CellBench/10x_5cl/10x_5cl_data.csv",
+   "compressed": 17243057,
+   "size": 91511256
+  },
+  {
+   "name": "Intra-dataset/CellBench/10x_5cl/Labels.csv",
+   "compressed": 2102,
+   "size": 32734
+  },
+  {
+   "name": "Intra-dataset/CellBench/CelSeq2_5cl/CelSeq2_5cl_data.csv",
+   "compressed": 3004966,
+   "size": 14873936
+  },
+  {
+   "name": "Intra-dataset/CellBench/CelSeq2_5cl/Labels.csv",
+   "compressed": 433,
+   "size": 4869
+  },
+  {
+   "name": "Rejection/Unseen populations/Garnett_gene_names.csv",
+   "compressed": 84181,
+   "size": 203324
+  },
+  {
+   "name": "Rejection/Unseen populations/Garnett_pretrained_classifier",
+   "compressed": 1998308,
+   "size": 2001934
+  },
+  {
+   "name": "Rejection/Unseen populations/Rejection_data.csv",
+   "compressed": 9052913,
+   "size": 299464565
+  },
+  {
+   "name": "Rejection/Unseen populations/Rejection_folds.RData",
+   "compressed": 28330,
+   "size": 29853
+  },
+  {
+   "name": "Rejection/Unseen populations/Rejection_Labels.csv",
+   "compressed": 6316,
+   "size": 148150
+  },
+  {
+   "name": "Rejection/Unseen populations/SCINA_Gene_signature.csv",
+   "compressed": 156,
+   "size": 203
+  },
+  {
+   "name": "Rejection/Unseen populations/Statistics.xlsx",
+   "compressed": 6402,
+   "size": 9421
+  },
+  {
+   "name": "Rejection/Unseen populations/ReadME.txt",
+   "compressed": 297,
+   "size": 550
+  },
+  {
+   "name": "Rejection/Negative_controls/Mouse/Mouse_Cortex_Pancreas.csv",
+   "compressed": 185716831,
+   "size": 563511564
+  },
+  {
+   "name": "Rejection/Negative_controls/Mouse/Labels.csv",
+   "compressed": 7271,
+   "size": 108427
+  },
+  {
+   "name": "Rejection/Negative_controls/Mouse/CV_folds.RData",
+   "compressed": 3738,
+   "size": 58527
+  },
+  {
+   "name": "Rejection/Negative_controls/Mouse/Garnett_hsPBMC_markers.txt",
+   "compressed": 395,
+   "size": 851
+  },
+  {
+   "name": "Rejection/Negative_controls/Mouse/Garnett_gene_names.csv",
+   "compressed": 37412,
+   "size": 96668
+  },
+  {
+   "name": "Rejection/Negative_controls/Statistics.xlsx",
+   "compressed": 6503,
+   "size": 9512
+  },
+  {
+   "name": "Rejection/Negative_controls/Human/CV_folds.RData",
+   "compressed": 4503,
+   "size": 68522
+  },
+  {
+   "name": "Rejection/Negative_controls/Human/Labels.csv",
+   "compressed": 12293,
+   "size": 223921
+  },
+  {
+   "name": "Rejection/Negative_controls/Human/Human_PBMC_Pancreas.csv",
+   "compressed": 29269949,
+   "size": 459952345
+  },
+  {
+   "name": "Rejection/Negative_controls/Human/Garnett_gene_names.csv",
+   "compressed": 48210,
+   "size": 92579
+  },
+  {
+   "name": "Rejection/Negative_controls/Human/Garnett_hsPBMC_markers.txt",
+   "compressed": 395,
+   "size": 851
+  },
+  {
+   "name": "Rejection/Negative_controls/Human/Garnett_hsPBMC",
+   "compressed": 1998308,
+   "size": 2001934
+  },
+  {
+   "name": "Rejection/Negative_controls/Human/DCS_data.csv",
+   "compressed": 21363439,
+   "size": 247988814
+  },
+  {
+   "name": "Rejection/Negative_controls/Human/DCS_labels.csv",
+   "compressed": 5539,
+   "size": 58649
+  },
+  {
+   "name": "Rejection/Negative_controls/Human/CIBERSORT.xlsx",
+   "compressed": 25693,
+   "size": 51367
+  },
+  {
+   "name": "Rejection/Negative_controls/Human/CIBERSORT_merged.xlsx",
+   "compressed": 7746,
+   "size": 8688
+  },
+  {
+   "name": "Rejection/Negative_controls/Human/SCINA_Gene_signature.csv",
+   "compressed": 156,
+   "size": 203
+  },
+  {
+   "name": "Rejection/Negative_controls/ReadME.txt",
+   "compressed": 327,
+   "size": 601
+  },
+  {
+   "name": "Scalability/Scalability_100.RData",
+   "compressed": 580874,
+   "size": 596519
+  },
+  {
+   "name": "Scalability/Filtered_TM_data.csv",
+   "compressed": 161874159,
+   "size": 2180342416
+  },
+  {
+   "name": "Scalability/Labels.csv",
+   "compressed": 29931,
+   "size": 990734
+  },
+  {
+   "name": "Scalability/ReadME.txt",
+   "compressed": 299,
+   "size": 526
+  },
+  {
+   "name": "Scalability/Scalability_1.RData",
+   "compressed": 2956,
+   "size": 2956
+  },
+  {
+   "name": "Scalability/Scalability_5.RData",
+   "compressed": 10394,
+   "size": 10646
+  },
+  {
+   "name": "Scalability/Scalability_10.RData",
+   "compressed": 20614,
+   "size": 21449
+  },
+  {
+   "name": "Scalability/Scalability_20.RData",
+   "compressed": 55911,
+   "size": 59790
+  },
+  {
+   "name": "Scalability/Scalability_50.RData",
+   "compressed": 280115,
+   "size": 286833
+  }
+ ]
+}
