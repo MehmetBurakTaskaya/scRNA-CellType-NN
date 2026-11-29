@@ -1,0 +1,379 @@
+{
+ "k10": {
+  "pairs": [
+   {
+    "train": "10Xv2",
+    "test": "Drop-seq",
+    "common_classes": [
+     "B cell",
+     "CD14+ monocyte",
+     "CD16+ monocyte",
+     "CD4+ T cell",
+     "Cytotoxic T cell",
+     "Natural killer cell"
+    ],
+    "diagonal": {
+     "logreg": 0.8684034125533211,
+     "svm": 0.8472600718612765,
+     "mlp": 0.8589636101861796
+    },
+    "off_diagonal": {
+     "logreg": 0.7422537337120039,
+     "svm": 0.7326720675806675,
+     "mlp": 0.765572895623244
+    },
+    "drop": {
+     "logreg": 0.12614967884131723,
+     "svm": 0.114588004280609,
+     "mlp": 0.09339071456293557
+    },
+    "mean_drop": 0.1113761325616206,
+    "model_gap": 0.032900828042576546
+   },
+   {
+    "train": "10Xv2",
+    "test": "inDrop",
+    "common_classes": [
+     "B cell",
+     "CD14+ monocyte",
+     "CD16+ monocyte",
+     "CD4+ T cell",
+     "Cytotoxic T cell",
+     "Dendritic cell",
+     "Megakaryocyte",
+     "Natural killer cell",
+     "Plasmacytoid dendritic cell"
+    ],
+    "diagonal": {
+     "logreg": 0.9333333333333333,
+     "svm": 0.8867924528301887,
+     "mlp": 0.9009756807921946
+    },
+    "off_diagonal": {
+     "logreg": 0.7006028131279304,
+     "svm": 0.7197278911564626,
+     "mlp": 0.6743976631737597
+    },
+    "drop": {
+     "logreg": 0.23273052020540297,
+     "svm": 0.16706456167372608,
+     "mlp": 0.22657801761843488
+    },
+    "mean_drop": 0.20879103316585465,
+    "model_gap": 0.04533022798270292
+   },
+   {
+    "train": "10Xv2",
+    "test": "Seq-Well",
+    "common_classes": [
+     "B cell",
+     "CD14+ monocyte",
+     "CD4+ T cell",
+     "Cytotoxic T cell"
+    ],
+    "diagonal": {
+     "logreg": 0.8901358178124086,
+     "svm": 0.8909993514496126,
+     "mlp": 0.8911757531071961
+    },
+    "off_diagonal": {
+     "logreg": 0.7432141045154743,
+     "svm": 0.75675057208238,
+     "mlp": 0.7992252709301466
+    },
+    "drop": {
+     "logreg": 0.14692171329693426,
+     "svm": 0.13424877936723267,
+     "mlp": 0.09195048217704949
+    },
+    "mean_drop": 0.12437365828040547,
+    "model_gap": 0.0560111664146723
+   },
+   {
+    "train": "Drop-seq",
+    "test": "10Xv2",
+    "common_classes": [
+     "B cell",
+     "CD14+ monocyte",
+     "CD16+ monocyte",
+     "CD4+ T cell",
+     "Cytotoxic T cell",
+     "Natural killer cell"
+    ],
+    "diagonal": {
+     "logreg": 0.7934324760723562,
+     "svm": 0.7758674715138362,
+     "mlp": 0.7384785596318592
+    },
+    "off_diagonal": {
+     "logreg": 0.7614734991784171,
+     "svm": 0.6904251401242073,
+     "mlp": 0.6189221154161596
+    },
+    "drop": {
+     "logreg": 0.03195897689393912,
+     "svm": 0.08544233138962887,
+     "mlp": 0.11955644421569955
+    },
+    "mean_drop": 0.07898591749975585,
+    "model_gap": 0.1425513837622575
+   },
+   {
+    "train": "Drop-seq",
+    "test": "inDrop",
+    "common_classes": [
+     "B cell",
+     "CD14+ monocyte",
+     "CD16+ monocyte",
+     "CD4+ T cell",
+     "Cytotoxic T cell",
+     "Natural killer cell"
+    ],
+    "diagonal": {
+     "logreg": 0.7934324760723562,
+     "svm": 0.7758674715138362,
+     "mlp": 0.7384785596318592
+    },
+    "off_diagonal": {
+     "logreg": 0.674901293870772,
+     "svm": 0.6215301780176432,
+     "mlp": 0.6309758607875692
+    },
+    "drop": {
+     "logreg": 0.1185311822015842,
+     "svm": 0.15433729349619296,
+     "mlp": 0.10750269884428998
+    },
+    "mean_drop": 0.12679039151402238,
+    "model_gap": 0.053371115853128814
+   },
+   {
+    "train": "Drop-seq",
+    "test": "Seq-Well",
+    "common_classes": [
+     "B cell",
+     "CD14+ monocyte",
+     "CD4+ T cell",
+     "Cytotoxic T cell"
+    ],
+    "diagonal": {
+     "logreg": 0.7552736465612517,
+     "svm": 0.7400502683820397,
+     "mlp": 0.7762103335850243
+    },
+    "off_diagonal": {
+     "logreg": 0.7083333333333333,
+     "svm": 0.6754629501096643,
+     "mlp": 0.7096462085012202
+    },
+    "drop": {
+     "logreg": 0.04694031322791847,
+     "svm": 0.0645873182723754,
+     "mlp": 0.06656412508380416
+    },
+    "mean_drop": 0.059363918861366015,
+    "model_gap": 0.03418325839155589
+   },
+   {
+    "train": "inDrop",
+    "test": "10Xv2",
+    "common_classes": [
+     "B cell",
+     "CD14+ monocyte",
+     "CD16+ monocyte",
+     "CD4+ T cell",
+     "Cytotoxic T cell",
+     "Megakaryocyte",
+     "Plasmacytoid dendritic cell"
+    ],
+    "diagonal": {
+     "logreg": 0.7970049916805324,
+     "svm": 0.7980049875311721,
+     "mlp": 0.8199117515836308
+    },
+    "off_diagonal": {
+     "logreg": 0.8227114716106605,
+     "svm": 0.8339124391938847,
+     "mlp": 0.6389355254720296
+    },
+    "drop": {
+     "logreg": -0.02570647993012809,
+     "svm": -0.035907451662712586,
+     "mlp": 0.18097622611160125
+    },
+    "mean_drop": 0.03978743150625352,
+    "model_gap": 0.1949769137218551
+   },
+   {
+    "train": "inDrop",
+    "test": "Drop-seq",
+    "common_classes": [
+     "B cell",
+     "CD14+ monocyte",
+     "CD16+ monocyte",
+     "CD4+ T cell",
+     "Cytotoxic T cell"
+    ],
+    "diagonal": {
+     "logreg": 0.7970049916805324,
+     "svm": 0.7980049875311721,
+     "mlp": 0.8215220575417629
+    },
+    "off_diagonal": {
+     "logreg": 0.8028419182948491,
+     "svm": 0.7822105951602355,
+     "mlp": 0.6835441358545449
+    },
+    "drop": {
+     "logreg": -0.005836926614316673,
+     "svm": 0.015794392370936605,
+     "mlp": 0.137977921687218
+    },
+    "mean_drop": 0.04931179581461265,
+    "model_gap": 0.1192977824403042
+   },
+   {
+    "train": "inDrop",
+    "test": "Seq-Well",
+    "common_classes": [
+     "B cell",
+     "CD14+ monocyte",
+     "CD4+ T cell",
+     "Cytotoxic T cell"
+    ],
+    "diagonal": {
+     "logreg": 0.8348661322039026,
+     "svm": 0.8278749911312341,
+     "mlp": 0.8477221725370789
+    },
+    "off_diagonal": {
+     "logreg": 0.8053241874897925,
+     "svm": 0.7778531106754905,
+     "mlp": 0.8531851272729245
+    },
+    "drop": {
+     "logreg": 0.02954194471411009,
+     "svm": 0.05002188045574363,
+     "mlp": -0.005462954735845571
+    },
+    "mean_drop": 0.024700290144669384,
+    "model_gap": 0.07533201659743405
+   },
+   {
+    "train": "Seq-Well",
+    "test": "10Xv2",
+    "common_classes": [
+     "B cell",
+     "CD14+ monocyte",
+     "CD4+ T cell",
+     "Cytotoxic T cell"
+    ],
+    "diagonal": {
+     "logreg": 0.78190188641581,
+     "svm": 0.7876484380909159,
+     "mlp": 0.8177885044295401
+    },
+    "off_diagonal": {
+     "logreg": 0.8042716321233527,
+     "svm": 0.7782212086659065,
+     "mlp": 0.8281251491324005
+    },
+    "drop": {
+     "logreg": -0.022369745707542688,
+     "svm": 0.009427229425009398,
+     "mlp": -0.010336644702860442
+    },
+    "mean_drop": -0.007759720328464577,
+    "model_gap": 0.049903940466494046
+   },
+   {
+    "train": "Seq-Well",
+    "test": "Drop-seq",
+    "common_classes": [
+     "B cell",
+     "CD14+ monocyte",
+     "CD4+ T cell",
+     "Cytotoxic T cell"
+    ],
+    "diagonal": {
+     "logreg": 0.78190188641581,
+     "svm": 0.7876484380909159,
+     "mlp": 0.8177885044295401
+    },
+    "off_diagonal": {
+     "logreg": 0.6067881356455005,
+     "svm": 0.5939926463871381,
+     "mlp": 0.6588080961853556
+    },
+    "drop": {
+     "logreg": 0.17511375077030955,
+     "svm": 0.19365579170377778,
+     "mlp": 0.15898040824418447
+    },
+    "mean_drop": 0.17591665023942393,
+    "model_gap": 0.06481544979821752
+   },
+   {
+    "train": "Seq-Well",
+    "test": "inDrop",
+    "common_classes": [
+     "B cell",
+     "CD14+ monocyte",
+     "CD4+ T cell",
+     "Cytotoxic T cell"
+    ],
+    "diagonal": {
+     "logreg": 0.78190188641581,
+     "svm": 0.7876484380909159,
+     "mlp": 0.8177885044295401
+    },
+    "off_diagonal": {
+     "logreg": 0.7531831545019125,
+     "svm": 0.731759303167195,
+     "mlp": 0.7783294913496555
+    },
+    "drop": {
+     "logreg": 0.02871873191389751,
+     "svm": 0.05588913492372094,
+     "mlp": 0.03945901307988464
+    },
+    "mean_drop": 0.0413556266391677,
+    "model_gap": 0.046570188182460504
+   }
+  ],
+  "median_drop": 0.06917491818056093,
+  "median_model_gap": 0.054691141133900556,
+  "claim_holds": true,
+  "pairs_drop_exceeds_gap": 6,
+  "n_pairs": 12
+ },
+ "k14": {
+  "condition_1_mlp_does_not_beat_best_linear": {
+   "best_linear": "logreg",
+   "holds": true,
+   "verdict": "tie"
+  },
+  "condition_2_svm_trains_faster_than_mlp": {
+   "svm_fit_seconds": 9.012026299998979,
+   "mlp_fit_seconds_median": 0.3294513000000734,
+   "holds": false
+  },
+  "condition_3_cross_protocol_below_diagonal": {
+   "pairs_below_diagonal": 11,
+   "of": 12,
+   "column_means": {
+    "10Xv2": 0.8023951326010125,
+    "Drop-seq": 0.7230385609717991,
+    "inDrop": 0.70376980301697,
+    "Seq-Well": 0.7680278078205576,
+    "Smart-Seq2": 0.7491144714432499,
+    "CEL-Seq2": 0.5461522526361955
+   },
+   "lowest_two_columns": [
+    "CEL-Seq2",
+    "inDrop"
+   ],
+   "holds": false
+  }
+ }
+}
