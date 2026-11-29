@@ -1,0 +1,596 @@
+{
+ "T cells": {
+  "n_train": 1616,
+  "n_known_test": 405,
+  "n_unseen": 5310,
+  "trained_classes": [
+   "CD14+ Monocyte",
+   "CD19+ B",
+   "CD34+",
+   "CD56+ NK",
+   "Dendritic"
+  ],
+  "unseen_classes": [
+   "CD4+ T Helper2",
+   "CD4+/CD25 T Reg",
+   "CD4+/CD45RA+/CD25- Naive T",
+   "CD4+/CD45RO+ Memory",
+   "CD8+ Cytotoxic T",
+   "CD8+/CD45RA+ Naive Cytotoxic"
+  ],
+  "models": {
+   "svm_rejection": {
+    "unseen": {
+     "pct_rejected": 11.939736346516007,
+     "assigned_to": {
+      "CD19+ B": 3671,
+      "CD56+ NK": 1000,
+      "Dendritic": 4,
+      "CD14+ Monocyte": 1
+     },
+     "top_probability_quartiles": [
+      0.8238860218963254,
+      0.909272455393575,
+      0.9452244922773461
+     ]
+    },
+    "known": {
+     "pct_rejected": 8.148148148148149,
+     "assigned_to": {
+      "CD56+ NK": 191,
+      "CD19+ B": 126,
+      "CD14+ Monocyte": 30,
+      "Dendritic": 23,
+      "CD34+": 2
+     },
+     "top_probability_quartiles": [
+      0.9229860318136874,
+      0.953436272524863,
+      0.9692439118585807
+     ],
+     "median_f1_assigned": 0.9501162544916508
+    }
+   },
+   "logreg": {
+    "unseen": {
+     "pct_rejected": 5.517890772128061,
+     "assigned_to": {
+      "CD19+ B": 4091,
+      "CD56+ NK": 919,
+      "Dendritic": 6,
+      "CD14+ Monocyte": 1
+     },
+     "top_probability_quartiles": [
+      0.9405564206993681,
+      0.9841155679511621,
+      0.9949285283069986
+     ]
+    },
+    "known": {
+     "pct_rejected": 3.7037037037037033,
+     "assigned_to": {
+      "CD56+ NK": 190,
+      "CD19+ B": 126,
+      "Dendritic": 35,
+      "CD14+ Monocyte": 35,
+      "CD34+": 4
+     },
+     "top_probability_quartiles": [
+      0.9949315522047828,
+      0.9994593814356473,
+      0.9998832971254527
+     ],
+     "median_f1_assigned": 0.8997730050637331
+    }
+   },
+   "mlp": {
+    "seeds": [
+     {
+      "unseen": {
+       "pct_rejected": 15.781544256120528,
+       "assigned_to": {
+        "CD19+ B": 3376,
+        "CD56+ NK": 1090,
+        "Dendritic": 4,
+        "CD34+": 1,
+        "CD14+ Monocyte": 1
+       },
+       "top_probability_quartiles": [
+        0.7977922111749649,
+        0.9285951554775238,
+        0.9789470434188843
+       ]
+      },
+      "known": {
+       "pct_rejected": 7.901234567901234,
+       "assigned_to": {
+        "CD56+ NK": 189,
+        "CD19+ B": 124,
+        "Dendritic": 29,
+        "CD14+ Monocyte": 28,
+        "CD34+": 3
+       },
+       "top_probability_quartiles": [
+        0.977794885635376,
+        0.9984152317047119,
+        0.9998119473457336
+       ],
+       "median_f1_assigned": 0.8959349593495936
+      }
+     },
+     {
+      "unseen": {
+       "pct_rejected": 15.122410546139358,
+       "assigned_to": {
+        "CD19+ B": 3453,
+        "CD56+ NK": 1049,
+        "Dendritic": 4,
+        "CD14+ Monocyte": 1
+       },
+       "top_probability_quartiles": [
+        0.8006613701581955,
+        0.9259762167930603,
+        0.975957065820694
+       ]
+      },
+      "known": {
+       "pct_rejected": 8.148148148148149,
+       "assigned_to": {
+        "CD56+ NK": 190,
+        "CD19+ B": 125,
+        "CD14+ Monocyte": 28,
+        "Dendritic": 26,
+        "CD34+": 3
+       },
+       "top_probability_quartiles": [
+        0.9728776216506958,
+        0.9982988238334656,
+        0.9997833371162415
+       ],
+       "median_f1_assigned": 0.9299300060864273
+      }
+     },
+     {
+      "unseen": {
+       "pct_rejected": 14.48210922787194,
+       "assigned_to": {
+        "CD19+ B": 3457,
+        "CD56+ NK": 1077,
+        "Dendritic": 5,
+        "CD34+": 1,
+        "CD14+ Monocyte": 1
+       },
+       "top_probability_quartiles": [
+        0.8165421783924103,
+        0.9386784434318542,
+        0.9820744842290878
+       ]
+      },
+      "known": {
+       "pct_rejected": 5.9259259259259265,
+       "assigned_to": {
+        "CD56+ NK": 189,
+        "CD19+ B": 125,
+        "CD14+ Monocyte": 41,
+        "Dendritic": 23,
+        "CD34+": 3
+       },
+       "top_probability_quartiles": [
+        0.9785839915275574,
+        0.9987112283706665,
+        0.9998492002487183
+       ],
+       "median_f1_assigned": 0.9284001743679163
+      }
+     }
+    ],
+    "epochs": 4,
+    "unseen_pct_rejected_mean": 15.128688010043943,
+    "known_pct_rejected_mean": 7.325102880658437
+   }
+  }
+ },
+ "CD4+ T cells": {
+  "n_train": 4876,
+  "n_known_test": 1220,
+  "n_unseen": 1235,
+  "trained_classes": [
+   "CD14+ Monocyte",
+   "CD19+ B",
+   "CD34+",
+   "CD56+ NK",
+   "CD8+ Cytotoxic T",
+   "CD8+/CD45RA+ Naive Cytotoxic",
+   "Dendritic"
+  ],
+  "unseen_classes": [
+   "CD4+ T Helper2",
+   "CD4+/CD25 T Reg",
+   "CD4+/CD45RA+/CD25- Naive T",
+   "CD4+/CD45RO+ Memory"
+  ],
+  "models": {
+   "svm_rejection": {
+    "unseen": {
+     "pct_rejected": 75.95141700404858,
+     "assigned_to": {
+      "CD8+ Cytotoxic T": 175,
+      "CD8+/CD45RA+ Naive Cytotoxic": 121,
+      "Dendritic": 1
+     },
+     "top_probability_quartiles": [
+      0.5247978953334452,
+      0.6033147520900288,
+      0.697074216696512
+     ]
+    },
+    "known": {
+     "pct_rejected": 56.9672131147541,
+     "assigned_to": {
+      "CD8+ Cytotoxic T": 223,
+      "CD56+ NK": 112,
+      "CD8+/CD45RA+ Naive Cytotoxic": 89,
+      "CD19+ B": 78,
+      "Dendritic": 15,
+      "CD14+ Monocyte": 7,
+      "CD34+": 1
+     },
+     "top_probability_quartiles": [
+      0.5493869224400364,
+      0.6630724807621645,
+      0.802551197482714
+     ],
+     "median_f1_assigned": 0.9354166666666667
+    }
+   },
+   "logreg": {
+    "unseen": {
+     "pct_rejected": 9.554655870445345,
+     "assigned_to": {
+      "CD8+/CD45RA+ Naive Cytotoxic": 539,
+      "CD8+ Cytotoxic T": 529,
+      "CD19+ B": 43,
+      "Dendritic": 5,
+      "CD14+ Monocyte": 1
+     },
+     "top_probability_quartiles": [
+      0.9268660239649198,
+      0.9957214748410427,
+      0.9999046961873048
+     ]
+    },
+    "known": {
+     "pct_rejected": 8.688524590163935,
+     "assigned_to": {
+      "CD8+ Cytotoxic T": 411,
+      "CD8+/CD45RA+ Naive Cytotoxic": 353,
+      "CD56+ NK": 167,
+      "CD19+ B": 116,
+      "CD14+ Monocyte": 33,
+      "Dendritic": 30,
+      "CD34+": 4
+     },
+     "top_probability_quartiles": [
+      0.9519221637644604,
+      0.9984784090721286,
+      0.9999925204423216
+     ],
+     "median_f1_assigned": 0.7393764002987304
+    }
+   },
+   "mlp": {
+    "seeds": [
+     {
+      "unseen": {
+       "pct_rejected": 46.558704453441294,
+       "assigned_to": {
+        "CD8+ Cytotoxic T": 386,
+        "CD8+/CD45RA+ Naive Cytotoxic": 270,
+        "Dendritic": 2,
+        "CD19+ B": 1,
+        "CD14+ Monocyte": 1
+       },
+       "top_probability_quartiles": [
+        0.5927384793758392,
+        0.7237540483474731,
+        0.8477802574634552
+       ]
+      },
+      "known": {
+       "pct_rejected": 30.16393442622951,
+       "assigned_to": {
+        "CD8+ Cytotoxic T": 281,
+        "CD8+/CD45RA+ Naive Cytotoxic": 250,
+        "CD56+ NK": 180,
+        "CD19+ B": 87,
+        "CD14+ Monocyte": 28,
+        "Dendritic": 23,
+        "CD34+": 3
+       },
+       "top_probability_quartiles": [
+        0.659628301858902,
+        0.8439964056015015,
+        0.9781620502471924
+       ],
+       "median_f1_assigned": 0.9008625646923519
+      }
+     },
+     {
+      "unseen": {
+       "pct_rejected": 45.18218623481781,
+       "assigned_to": {
+        "CD8+ Cytotoxic T": 370,
+        "CD8+/CD45RA+ Naive Cytotoxic": 303,
+        "Dendritic": 2,
+        "CD19+ B": 1,
+        "CD14+ Monocyte": 1
+       },
+       "top_probability_quartiles": [
+        0.5938836336135864,
+        0.7266916632652283,
+        0.8518657684326172
+       ]
+      },
+      "known": {
+       "pct_rejected": 28.442622950819676,
+       "assigned_to": {
+        "CD8+ Cytotoxic T": 297,
+        "CD8+/CD45RA+ Naive Cytotoxic": 282,
+        "CD56+ NK": 154,
+        "CD19+ B": 88,
+        "Dendritic": 26,
+        "CD14+ Monocyte": 22,
+        "CD34+": 4
+       },
+       "top_probability_quartiles": [
+        0.6764730662107468,
+        0.8450929522514343,
+        0.9744179099798203
+       ],
+       "median_f1_assigned": 0.868362004487659
+      }
+     },
+     {
+      "unseen": {
+       "pct_rejected": 43.64372469635627,
+       "assigned_to": {
+        "CD8+ Cytotoxic T": 462,
+        "CD8+/CD45RA+ Naive Cytotoxic": 230,
+        "Dendritic": 2,
+        "CD19+ B": 1,
+        "CD14+ Monocyte": 1
+       },
+       "top_probability_quartiles": [
+        0.6098129451274872,
+        0.7306817173957825,
+        0.8718481957912445
+       ]
+      },
+      "known": {
+       "pct_rejected": 30.655737704918035,
+       "assigned_to": {
+        "CD8+ Cytotoxic T": 308,
+        "CD8+/CD45RA+ Naive Cytotoxic": 220,
+        "CD56+ NK": 166,
+        "CD19+ B": 89,
+        "CD14+ Monocyte": 39,
+        "Dendritic": 21,
+        "CD34+": 3
+       },
+       "top_probability_quartiles": [
+        0.6591784954071045,
+        0.8386679887771606,
+        0.9783154726028442
+       ],
+       "median_f1_assigned": 0.8649755229194481
+      }
+     }
+    ],
+    "epochs": 2,
+    "unseen_pct_rejected_mean": 45.12820512820512,
+    "known_pct_rejected_mean": 29.754098360655743
+   }
+  }
+ },
+ "CD4+/CD45RO+ memory": {
+  "n_train": 5586,
+  "n_known_test": 1399,
+  "n_unseen": 337,
+  "trained_classes": [
+   "CD14+ Monocyte",
+   "CD19+ B",
+   "CD34+",
+   "CD4+/CD25 T Reg",
+   "CD4+/CD45RA+/CD25- Naive T",
+   "CD56+ NK",
+   "CD8+ Cytotoxic T",
+   "CD8+/CD45RA+ Naive Cytotoxic",
+   "Dendritic"
+  ],
+  "unseen_classes": [
+   "CD4+/CD45RO+ Memory"
+  ],
+  "models": {
+   "svm_rejection": {
+    "unseen": {
+     "pct_rejected": 91.69139465875371,
+     "assigned_to": {
+      "CD8+ Cytotoxic T": 24,
+      "CD4+/CD25 T Reg": 3,
+      "CD8+/CD45RA+ Naive Cytotoxic": 1
+     },
+     "top_probability_quartiles": [
+      0.42379264765271785,
+      0.5035990470725357,
+      0.6057411150992693
+     ]
+    },
+    "known": {
+     "pct_rejected": 69.54967834167263,
+     "assigned_to": {
+      "CD8+ Cytotoxic T": 167,
+      "CD56+ NK": 117,
+      "CD19+ B": 66,
+      "CD8+/CD45RA+ Naive Cytotoxic": 53,
+      "CD4+/CD25 T Reg": 8,
+      "CD14+ Monocyte": 8,
+      "Dendritic": 6,
+      "CD34+": 1
+     },
+     "top_probability_quartiles": [
+      0.4796107002067821,
+      0.5868406618549423,
+      0.7385005724544835
+     ],
+     "median_f1_assigned": 0.8452380952380952
+    }
+   },
+   "logreg": {
+    "unseen": {
+     "pct_rejected": 13.056379821958458,
+     "assigned_to": {
+      "CD8+ Cytotoxic T": 128,
+      "CD4+/CD25 T Reg": 122,
+      "CD8+/CD45RA+ Naive Cytotoxic": 36,
+      "CD4+/CD45RA+/CD25- Naive T": 4,
+      "CD19+ B": 3
+     },
+     "top_probability_quartiles": [
+      0.837295232709081,
+      0.9900078166905117,
+      0.9997308552747391
+     ]
+    },
+    "known": {
+     "pct_rejected": 11.222301644031452,
+     "assigned_to": {
+      "CD8+ Cytotoxic T": 396,
+      "CD8+/CD45RA+ Naive Cytotoxic": 344,
+      "CD56+ NK": 179,
+      "CD4+/CD25 T Reg": 125,
+      "CD19+ B": 95,
+      "CD14+ Monocyte": 45,
+      "CD4+/CD45RA+/CD25- Naive T": 31,
+      "Dendritic": 23,
+      "CD34+": 4
+     },
+     "top_probability_quartiles": [
+      0.9017633114759112,
+      0.9956176580354924,
+      0.9999899650116744
+     ],
+     "median_f1_assigned": 0.7321565898853774
+    }
+   },
+   "mlp": {
+    "seeds": [
+     {
+      "unseen": {
+       "pct_rejected": 56.97329376854599,
+       "assigned_to": {
+        "CD8+ Cytotoxic T": 72,
+        "CD4+/CD25 T Reg": 68,
+        "CD8+/CD45RA+ Naive Cytotoxic": 5
+       },
+       "top_probability_quartiles": [
+        0.5246384143829346,
+        0.6640753746032715,
+        0.8280696272850037
+       ]
+      },
+      "known": {
+       "pct_rejected": 40.5289492494639,
+       "assigned_to": {
+        "CD8+ Cytotoxic T": 257,
+        "CD8+/CD45RA+ Naive Cytotoxic": 189,
+        "CD56+ NK": 185,
+        "CD19+ B": 85,
+        "CD4+/CD25 T Reg": 58,
+        "CD14+ Monocyte": 38,
+        "Dendritic": 17,
+        "CD34+": 3
+       },
+       "top_probability_quartiles": [
+        0.5749075710773468,
+        0.7792819142341614,
+        0.9634921550750732
+       ],
+       "median_f1_assigned": 0.8130857609103137
+      }
+     },
+     {
+      "unseen": {
+       "pct_rejected": 59.940652818991104,
+       "assigned_to": {
+        "CD8+ Cytotoxic T": 65,
+        "CD4+/CD25 T Reg": 61,
+        "CD8+/CD45RA+ Naive Cytotoxic": 9
+       },
+       "top_probability_quartiles": [
+        0.5132837891578674,
+        0.6383553743362427,
+        0.8124662041664124
+       ]
+      },
+      "known": {
+       "pct_rejected": 37.38384560400286,
+       "assigned_to": {
+        "CD8+ Cytotoxic T": 261,
+        "CD8+/CD45RA+ Naive Cytotoxic": 230,
+        "CD56+ NK": 170,
+        "CD19+ B": 85,
+        "CD14+ Monocyte": 68,
+        "CD4+/CD25 T Reg": 52,
+        "Dendritic": 7,
+        "CD34+": 3
+       },
+       "top_probability_quartiles": [
+        0.5937609374523163,
+        0.797218918800354,
+        0.9710521101951599
+       ],
+       "median_f1_assigned": 0.7899035761093429
+      }
+     },
+     {
+      "unseen": {
+       "pct_rejected": 49.85163204747774,
+       "assigned_to": {
+        "CD4+/CD25 T Reg": 89,
+        "CD8+ Cytotoxic T": 76,
+        "CD8+/CD45RA+ Naive Cytotoxic": 4
+       },
+       "top_probability_quartiles": [
+        0.5337148904800415,
+        0.7000280618667603,
+        0.8602113127708435
+       ]
+      },
+      "known": {
+       "pct_rejected": 41.815582558970696,
+       "assigned_to": {
+        "CD8+ Cytotoxic T": 269,
+        "CD56+ NK": 171,
+        "CD8+/CD45RA+ Naive Cytotoxic": 157,
+        "CD19+ B": 84,
+        "CD4+/CD25 T Reg": 67,
+        "CD14+ Monocyte": 49,
+        "Dendritic": 14,
+        "CD34+": 3
+       },
+       "top_probability_quartiles": [
+        0.5725774168968201,
+        0.7712785005569458,
+        0.9700740277767181
+       ],
+       "median_f1_assigned": 0.8051453936044932
+      }
+     }
+    ],
+    "epochs": 2,
+    "unseen_pct_rejected_mean": 55.58852621167161,
+    "known_pct_rejected_mean": 39.90945913747915
+   }
+  }
+ }
+}
