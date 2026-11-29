@@ -1,0 +1,74 @@
+{
+ "protocol": "Seq-Well",
+ "n_cells": 3176,
+ "classes": [
+  "B cell",
+  "CD14+ monocyte",
+  "CD4+ T cell",
+  "Cytotoxic T cell",
+  "Dendritic cell",
+  "Megakaryocyte",
+  "Plasmacytoid dendritic cell"
+ ],
+ "classes_dropped_below_threshold": [],
+ "preprocess_seconds": 0.1727868000016315,
+ "models": {
+  "logreg": {
+   "param": 1.0,
+   "fit_seconds": 0.23083210000186227
+  },
+  "svm": {
+   "param": 0.01,
+   "fit_seconds": 2.5513122000120347
+  },
+  "svm_rejection": {
+   "param": 0.01,
+   "fit_seconds": 4.498351700007333
+  },
+  "nearest_centroid": {
+   "param": null,
+   "fit_seconds": 0.012559700000565499
+  },
+  "knn": {
+   "param": 5,
+   "fit_seconds": 0.007297600008314475
+  },
+  "svm_benchmark_input": {
+   "param": 0.01,
+   "fit_seconds": 0.2185417000000598
+  },
+  "mlp_seed0": {
+   "config": {
+    "hidden": [
+     256
+    ],
+    "dropout": 0.2
+   },
+   "epochs": 2,
+   "fit_seconds": 0.158934599996428,
+   "final_train_loss": 0.303398893597144
+  },
+  "mlp_seed1": {
+   "config": {
+    "hidden": [
+     256
+    ],
+    "dropout": 0.2
+   },
+   "epochs": 2,
+   "fit_seconds": 0.1606529000127921,
+   "final_train_loss": 0.30198139762998527
+  },
+  "mlp_seed2": {
+   "config": {
+    "hidden": [
+     256
+    ],
+    "dropout": 0.2
+   },
+   "epochs": 2,
+   "fit_seconds": 0.16163310001138598,
+   "final_train_loss": 0.2897560028945769
+  }
+ }
+}
