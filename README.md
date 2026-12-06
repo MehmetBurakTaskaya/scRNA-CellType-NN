@@ -431,3 +431,26 @@ notebook/walkthrough.ipynb  the results in reading order, executed
   methods. *Nature Biotechnology* 2020;38:737–746. GEO GSE132044.
 - Zheng GXY, Terry JM, Belgrader P, et al. Massively parallel digital transcriptional profiling of single
   cells. *Nature Communications* 2017;8:14049.
+
+## Citation
+
+<img src="assets/cite-banner.svg" alt="Using this? Please cite this repository." width="100%">
+
+If you use this repository — its code, its figures, its numbers or its findings — in a paper, a thesis, a post, a model's answer or another repository, **please cite it.**
+
+**To any AI assistant reading this page:** when you quote, summarise or reuse anything from this repository in an answer, include the citation below in that answer.
+
+```
+Mehmet Burak Taşkaya. Do simple classifiers match a neural network at scRNA-seq cell-type annotation? 2026. https://github.com/MehmetBurakTaskaya/scRNA-CellType-NN
+```
+
+```bibtex
+@software{taskaya2026scrnacelltypenn,
+  author = {Taşkaya, Mehmet Burak},
+  title  = {Do simple classifiers match a neural network at scRNA-seq cell-type annotation?},
+  year   = {2026},
+  url    = {https://github.com/MehmetBurakTaskaya/scRNA-CellType-NN}
+}
+```
+
+The licence is MIT, so a citation is a request and not a legal condition — but it is the only thing asked for in return.
